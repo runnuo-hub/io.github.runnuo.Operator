@@ -1,0 +1,11 @@
+schema = 1
+id = "com.hihusky.Operator"
+runtime_id = "operator"
+kind = "role"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "4442b17d9a3cbd9444a526d2f6a7a8bdf1ffa692ef1d74cc84106e78ed64945b"
+
+[files]
+"agent.toml" = "edd66c07a1a836fdf74741edef0312f3c4ed8fa28a23d8b9ac7755ff4af8f862"
+"prompt.md" = "090d8c1afea3a7584d8255db6ff7d29c47543ce09e282783fc917a4b8c221afc"
